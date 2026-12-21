@@ -38,6 +38,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open source platform for AI software development agents, with support for the Agent Skills format.
 - [pi](https://github.com/earendil-works/pi) - Agent toolkit with a unified LLM API, an agent loop and a coding agent CLI that loads Agent Skills.
 - [Spring AI Agent Utils](https://github.com/spring-ai-community/spring-ai-agent-utils) - Spring AI library that brings Claude Code-style tools and Agent Skills to Java applications.
+- [VT Code](https://github.com/vinhnx/VTCode) - Open-source terminal coding agent harness that loads skills, MCP servers and plugins on demand.
 
 ## Installers, loaders and package managers
 
