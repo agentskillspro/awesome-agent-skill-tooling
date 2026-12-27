@@ -80,6 +80,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Registries and reference collections
 
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's community collection of instructions, agents and skills for GitHub Copilot.
+- [Cloudflare skills](https://github.com/cloudflare/skills) - Cloudflare's Agent Skills for building on Workers, Wrangler and its other developer products.
 - [Gemini skills](https://github.com/google-gemini/gemini-skills) - Google's skills for working with the Gemini API, SDKs and agent interactions.
 - [Hugging Face skills](https://github.com/huggingface/skills) - Hugging Face's Agent Skills for working with the Hub, datasets and model training.
 - [kungfu-registry](https://github.com/agentskillspro/kungfu-registry) - Public skill registry for kungfu in which every skill is security-scanned before it is served (maintained by the list authors).
