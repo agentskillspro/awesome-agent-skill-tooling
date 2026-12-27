@@ -85,6 +85,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [kungfu-registry](https://github.com/agentskillspro/kungfu-registry) - Public skill registry for kungfu in which every skill is security-scanned before it is served (maintained by the list authors).
 - [Microsoft skills](https://github.com/microsoft/skills) - Microsoft's skills, custom agents and AGENTS.md files that ground coding agents in its SDKs.
 - [pruf-registry](https://github.com/agentskillspro/pruf-registry) - Registry of free Agent Skills, each checked by pruf before merge (maintained by the list authors).
+- [Superpowers](https://github.com/obra/superpowers) - Skills library and software development method for coding agents, with skills for planning, testing and debugging.
 - [Trail of Bits skills](https://github.com/trailofbits/skills) - Trail of Bits skills for security research, vulnerability detection and audit workflows.
 
 ## Research
