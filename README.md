@@ -68,8 +68,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [agent-skill-audit](https://github.com/kally-xy/agent-skill-audit) - Read-only Python CLI that audits Agent Skill folders for risky scripts, leaked secrets and structural problems before installation.
 - [kungfu](https://github.com/agentskillspro/kungfu) - Self-hosted single-binary server that scans, sandboxes and serves Agent Skills for a team (maintained by the list authors).
 - [Nova-Proximity](https://github.com/Nova-Hunting/nova-proximity) - Security scanner for MCP servers and Agent Skills built on NOVA detection rules.
-- [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static scanner for Agent Skills, SKILL.md files and MCP configuration that never runs the target.
 - [Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner) - Cisco AI Defense scanner that detects prompt injection, data exfiltration and malicious code patterns in Agent Skills.
+- [SkillHawk](https://github.com/Berserk-hub150/skillhawk) - Zero-dependency static scanner for Agent Skills, SKILL.md files and MCP configuration that never runs the target.
 
 ## Evaluation and benchmarks
 
