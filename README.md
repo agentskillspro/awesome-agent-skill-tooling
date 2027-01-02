@@ -34,6 +34,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [goose](https://github.com/aaif-goose/goose) - Extensible open source AI agent for the desktop and terminal that can load Agent Skills.
 - [Letta Code](https://github.com/letta-ai/letta-code) - Stateful coding agent harness from Letta with persistent memory that loads global, project-scoped and agent-scoped skills.
 - [Mistral Vibe](https://github.com/mistralai/mistral-vibe) - Minimal command-line coding agent from Mistral AI with Agent Skills support.
+- [nanobot](https://github.com/HKUDS/nanobot) - Lightweight open source personal agent from HKUDS that supports the Agent Skills format.
 - [OpenCode](https://github.com/anomalyco/opencode) - Open source terminal coding agent that supports many model providers and loads Agent Skills.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open source platform for AI software development agents, with support for the Agent Skills format.
 - [pi](https://github.com/earendil-works/pi) - Agent toolkit with a unified LLM API, an agent loop and a coding agent CLI that loads Agent Skills.
