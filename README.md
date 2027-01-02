@@ -65,6 +65,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Security scanning
 
 - [agent-scan](https://github.com/snyk/agent-scan) - Snyk security scanner for AI agents, MCP servers and Agent Skills.
+- [agent-skill-audit](https://github.com/kally-xy/agent-skill-audit) - Read-only Python CLI that audits Agent Skill folders for risky scripts, leaked secrets and structural problems before installation.
 - [kungfu](https://github.com/agentskillspro/kungfu) - Self-hosted single-binary server that scans, sandboxes and serves Agent Skills for a team (maintained by the list authors).
 - [Nova-Proximity](https://github.com/Nova-Hunting/nova-proximity) - Security scanner for MCP servers and Agent Skills built on NOVA detection rules.
 - [Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner) - Cisco AI Defense scanner that detects prompt injection, data exfiltration and malicious code patterns in Agent Skills.
